@@ -10,7 +10,7 @@ This version of OpenEdge is as follows:
 
 ## Visual Studio Code 
 This project is located at `C:\workspace\PUGWorkshop2025`. I have installed the following plugins:
-- OpenEdge ABL - Riverside & Prorgess
+- OpenEdge ABL - Riverside & Progess
 - ProPeek - Baltic Amadeus
 - ABLUnit Test Runner - kherring
 - vscode-pets - tonybaloney
